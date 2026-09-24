@@ -1,6 +1,6 @@
 # Use Node.js LTS image
 FROM <account_id>.dkr.ecr.<account_region>.amazonaws.com/node:20.9.0-amd64
-
+asd
 # Set working directory
 WORKDIR /usr/src/app
 
